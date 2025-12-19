@@ -1,4 +1,4 @@
-# 💬 LiveLink
+# LiveLink
 
 > Real-time chat built with WebSockets — connect, chat, and see who’s online.
 
@@ -6,32 +6,27 @@ LiveLink is a full-stack real-time chat application that enables instant communi
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🔐 Login with a custom username
-- 💬 Real-time group chat
-- 👀 Typing indicators
-- 👥 Online users list with live presence tracking
-- 📢 Join and leave notifications
-- 🕓 Timestamps for each message
-- 🧠 (Optional) Private messaging and chat rooms
+* Login with a custom username
+* Real-time group chat
+* Typing indicators
+* Online users list with live presence tracking
+* Join and leave notifications
+* Timestamps for each message
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
-- React.js
-- socket.io-client
-- TailwindCSS (or CSS modules)
+
+* React.js
+* socket.io-client
+* TailwindCSS (or CSS modules)
 
 ### Backend
-- Node.js
-- Express
-- Socket.IO
 
-### Optional Enhancements
-- Redis for user sessions
-- MongoDB for chat history
-- JWT for secure authentication
-
+* Node.js
+* Express
+* Socket.IO
